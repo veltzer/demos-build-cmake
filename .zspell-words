@@ -3,3 +3,10 @@ Wconversion
 Werror
 Wuninitialized
 executables
+cmakelists
+config
+liba
+libb
+makefile
+subprojects
+txt
